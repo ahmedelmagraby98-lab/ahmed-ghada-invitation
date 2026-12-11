@@ -490,8 +490,8 @@ body.ready #muteBtn{opacity:1;pointer-events:auto}
     if(on){ muteBtn.classList.add("muted"); muteBtn.setAttribute("aria-pressed","true"); muteBtn.setAttribute("aria-label","شغّل الموسيقى"); }
     else  { muteBtn.classList.remove("muted"); muteBtn.setAttribute("aria-pressed","false"); muteBtn.setAttribute("aria-label","اسكت الموسيقى"); }
   }
-  /* the song starts at the «إدخلي عمري» vocal (1:47 into the track), and loops back to it */
-  var SONG_START = 107.4;
+  /* the song starts at the first sung words (about 1:12 into the track), and loops back to them */
+  var SONG_START = 71.6;
   function seekToStart(){
     try{ if(!bgm.currentTime || Math.abs(bgm.currentTime - SONG_START) > 1){ bgm.currentTime = SONG_START; } }catch(e){}
   }
