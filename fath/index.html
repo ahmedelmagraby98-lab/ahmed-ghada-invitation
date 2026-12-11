@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FBF6EE">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap">
+<title>دعوة زفاف — أحمد المغربي وغادة أيمن</title>
+<style>
+
+:root{
+  --paper:#FBF6EE;
+  --paper-2:#F6EEE2;
+  --desk:#EDE3D3;
+  --ink:#3B2B2A;
+  --ink-soft:#6B5750;
+  --wine:#57182A;
+  --wine-deep:#3E0F1D;
+  --gold:#A98549;
+  --gold-soft:#D8C39B;
+  --gold-line:rgba(169,133,73,.42);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--desk);
+  color:var(--ink);
+  font-family:'Amiri',"Traditional Arabic","Noto Naskh Arabic",serif;
+  font-size:17px;
+  line-height:1.95;
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+}
+.page{max-width:480px;margin:0 auto;background:#F7F0E4;padding-bottom:22px;
+  box-shadow:0 0 0 1px rgba(169,133,73,.16), 0 30px 70px -34px rgba(62,15,29,.42);
+  overflow:hidden}
+section{padding:0 26px}
+
+/* ---------- cover ---------- */
+.cover-wrap{padding:16px 13px 0}
+.frame{border:1px solid var(--gold-line);padding:6px;background:var(--paper)}
+.frame-in{border:1px solid var(--gold-line);padding:36px 16px 32px;text-align:center}
+.kicker{
+  display:flex;align-items:center;justify-content:center;gap:13px;
+  margin:0 0 30px;color:var(--gold);font-size:16px;line-height:1;
+}
+.kicker .k-line{display:block;width:38px;height:1px;background:var(--gold-soft)}
+.names{margin:0;padding:0;font-family:'Amiri',serif;font-weight:700;color:var(--wine);line-height:1.5}
+.names .name{display:block;font-size:clamp(40px,13.4vw,56px);line-height:1.45}
+.names .amp{margin:2px 0 0;line-height:1}
+.names .amp svg{display:block;margin:0 auto}
+.verse{
+  margin:26px 0 0;color:var(--ink-soft);font-size:17px;line-height:2.15;text-align:center;
+}
+.verse .quote{color:var(--gold)}
+.cover-foot{margin:24px 0 0;color:var(--ink-soft);font-size:14.5px}
+.cover-cue{display:flex;flex-direction:column;align-items:center;gap:6px;margin:16px 0 0;color:var(--gold);font-size:14px;line-height:1}
+.cover-cue svg{animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(4px);opacity:1}}
+
+/* ---------- shared ---------- */
+.block{margin:14px 14px 0;padding:26px 18px 24px;background:#FFFDF8;border:1px solid var(--gold-line);border-radius:14px;
+  box-shadow:0 14px 28px -26px rgba(62,15,29,.5)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.eyebrow{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  color:var(--gold);font-size:14px;margin:0 0 18px;line-height:1;
+}
+.eyebrow:before,.eyebrow:after{content:"";display:block;width:26px;height:1px;background:var(--gold-soft)}
+.lead{text-align:center;margin:0;font-size:18px;line-height:2.05;color:var(--ink)}
+
+/* ---------- date ---------- */
+.date-card{text-align:center;background:var(--paper-2);border:1px solid var(--gold-line);padding:28px 16px}
+.date-main{font-family:'Amiri',serif;font-weight:400;font-size:clamp(30px,9.6vw,38px);color:var(--wine);margin:0;line-height:1.6}
+.date-sub{margin:6px 0 0;color:var(--ink-soft);font-size:15.5px}
+.date-time{margin:12px 0 0;color:var(--wine);font-size:18px}
+.date-time b{font-weight:700}
+
+/* ---------- venue ---------- */
+.venue-name{font-family:'Amiri',serif;font-weight:700;font-size:27px;color:var(--wine);margin:0 0 4px;text-align:center;line-height:1.6}
+.venue-addr{margin:0;text-align:center;color:var(--ink-soft);font-size:15.5px}
+
+/* ---------- countdown ---------- */
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0}
+.cd .cell{background:var(--paper-2);border:1px solid var(--gold-line);padding:12px 4px 9px;text-align:center}
+.cd .num{display:block;font-family:'Amiri',serif;font-weight:400;font-size:28px;color:var(--wine);line-height:1.3}
+.cd .lab{display:block;font-size:13px;color:var(--ink-soft)}
+.cd-note{text-align:center;color:var(--ink-soft);font-size:13.5px;margin:12px 0 0;min-height:0}
+.cd-note:empty{display:none}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;padding:15px 18px;border-radius:2px;border:1px solid var(--wine);
+  background:var(--wine);color:#FDF8F1;text-decoration:none;
+  font-family:'Amiri',serif;font-size:17.5px;line-height:1.25;
+  transition:background .18s ease,color .18s ease;
+}
+.btn:active{background:var(--wine-deep)}
+.btn.ghost{background:transparent;color:var(--wine);border-color:var(--gold-line)}
+.btn.ghost:active{background:var(--paper-2)}
+.btn svg{flex:0 0 auto}
+.btn-row{margin:18px 0 0}
+.btn-row + .btn-row{margin-top:10px}
+
+/* ---------- share ---------- */
+.share{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0}
+.share a,.share button{
+  flex:0 0 calc((100% - 16px)/3);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  padding:15px 6px;background:var(--paper-2);border:1px solid var(--gold-line);border-radius:2px;
+  color:var(--wine);text-decoration:none;font-family:'Amiri',serif;font-size:14.5px;
+  cursor:pointer;
+}
+.share a:active,.share button:active{background:var(--paper-2)}
+.share svg{display:block}
+
+/* ---------- footer ---------- */
+.photo-card{padding:13px}
+.photo-frame{border:1px solid var(--gold-line);padding:9px;background:var(--paper)}
+.photo-frame img{display:block;width:100%;height:auto;border:1px solid var(--gold-line)}
+.fam-label{text-align:center;color:var(--gold);font-size:13.5px;margin:0;line-height:1.6}
+.fam-couple{text-align:center;font-family:'Amiri',serif;font-weight:700;color:var(--wine);font-size:clamp(25px,7.6vw,31px);line-height:1.6;margin:2px 0 0}
+.fam-name{text-align:center;font-family:'Amiri',serif;font-weight:700;color:var(--wine);font-size:clamp(19px,5.8vw,24px);line-height:1.7;margin:3px 0 0}
+.fam-gap{margin-top:16px}
+.fam-mono{display:flex;justify-content:center;margin:15px 0}
+.rsvp-num{text-align:center;color:var(--ink-soft);font-size:15px;margin:14px 0 0;letter-spacing:.02em}
+.footer{margin:14px 14px 0;padding:40px 18px 38px;text-align:center;background:#FFFDF8;border:1px solid var(--gold-line);border-radius:14px}
+.footer .names-sm{font-family:'Amiri',serif;font-weight:700;color:var(--wine);font-size:21px;margin:18px 0 0}
+.footer .closing{color:var(--ink-soft);font-size:15.5px;margin:10px 0 0}
+.footer .tiny{color:var(--ink-soft);font-size:13px;margin:8px 0 0}
+
+/* ---------- envelope gate ---------- */
+html.locked,html.locked body{overflow:hidden;height:100%}
+.gate{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(125% 95% at 50% 0%,#FDF8F1 0%,#F7EFE3 58%,#F0E4D1 100%);
+  transition:opacity .55s ease}
+.gate.gone{opacity:0;pointer-events:none}
+.gate-inner{display:flex;flex-direction:column;align-items:center;gap:24px;width:100%;max-width:420px;padding:24px}
+.gate-kicker{display:flex;align-items:center;gap:13px;color:var(--gold);font-size:16px;line-height:1;margin:0}
+.gate-kicker:before,.gate-kicker:after{content:"";display:block;width:34px;height:1px;background:var(--gold-soft)}
+.env{position:relative;width:min(74vw,296px);aspect-ratio:3/2;border:0;padding:0;background:none;cursor:pointer;
+  perspective:900px;-webkit-appearance:none;appearance:none;font:inherit}
+.env-body{position:absolute;inset:0;background:#F6EEE2;border:1px solid var(--gold-line);border-radius:3px;z-index:1;
+  box-shadow:0 24px 46px -24px rgba(62,15,29,.5),inset 0 1px 0 rgba(255,255,255,.7)}
+.env-body:before,.env-body:after{content:"";position:absolute;bottom:0;width:1px;height:62%;background:var(--gold-line);opacity:.55}
+.env-body:before{left:0;transform-origin:bottom left;transform:rotate(28deg)}
+.env-body:after{right:0;transform-origin:bottom right;transform:rotate(-28deg)}
+.env-card{position:absolute;inset:13px 11px 11px;background:#FFFDF8;border:1px solid var(--gold-line);border-radius:2px;z-index:2;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;
+  font-family:'Amiri',serif;font-weight:700;color:var(--wine);font-size:clamp(14px,4.4vw,18px);line-height:1.7;
+  opacity:0;transform:translateY(10px);
+  transition:transform .95s cubic-bezier(.2,.72,.2,1) .3s,opacity .5s ease .3s}
+.env-card i{font-style:normal;color:var(--gold);font-size:.72em;line-height:1}
+.env-flap{position:absolute;top:0;left:0;width:100%;height:54%;transform-origin:top center;z-index:3;
+  transition:transform .9s cubic-bezier(.45,.05,.25,1)}
+.env-flap svg{display:block;width:100%;height:100%}
+.env-seal{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;
+  background:var(--wine);color:#E9D2A4;border:1px solid #C9A96A;display:flex;align-items:center;justify-content:center;
+  font-family:'Amiri',serif;font-size:15px;line-height:1;z-index:4;
+  box-shadow:0 5px 12px -5px rgba(62,15,29,.65);transition:opacity .35s ease,transform .35s ease}
+.gate.open .env-flap{animation:flapOpen .95s cubic-bezier(.45,.05,.25,1) forwards}
+@keyframes flapOpen{
+  0%{transform:rotateX(0);z-index:3}
+  48%{transform:rotateX(88deg);z-index:3}
+  49%{transform:rotateX(90deg);z-index:0}
+  100%{transform:rotateX(178deg);z-index:0}
+}
+.gate.open .env-seal{opacity:0;transform:translate(-50%,-50%) scale(.55)}
+.gate.open .env-card{opacity:1;transform:translateY(-74%)}
+.gate.expand .env-card{transform:translateY(-46%) scale(8.5);opacity:0;
+  transition:transform 1s cubic-bezier(.55,0,.8,.2),opacity .75s ease .25s}
+.gate-names{font-family:'Amiri',serif;font-weight:700;color:var(--wine);font-size:clamp(26px,8vw,33px);line-height:1.4;margin:-6px 0 0;text-align:center}
+.gate-names span{color:var(--gold);font-size:.8em}
+.env-card .mono{font-size:clamp(19px,5.6vw,24px);color:var(--wine);line-height:1.2}
+.env-card .card-rule{display:block;width:44px;height:1px;background:var(--gold-soft);margin:9px 0}
+.env-card .card-date{font-size:12.5px;color:var(--gold);letter-spacing:.14em;line-height:1}
+.gate-hint{display:flex;flex-direction:column;align-items:center;gap:7px;color:var(--ink-soft);font-size:15.5px;margin:0;text-align:center}
+#muteBtn{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;width:44px;height:44px;
+  border-radius:50%;background:#FFFDF8;border:1px solid var(--gold-line);color:var(--wine);
+  display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;
+  box-shadow:0 8px 18px -10px rgba(62,15,29,.5);opacity:0;pointer-events:none;transition:opacity .45s ease}
+body.ready #muteBtn{opacity:1;pointer-events:auto}
+#muteBtn .ic-off{display:none}
+#muteBtn.muted .ic-on{display:none}
+#muteBtn.muted .ic-off{display:block}
+@media (prefers-reduced-motion:reduce){
+  .env-flap,.env-card,.env-seal,.gate{transition-duration:.01ms!important}
+  .gate.open .env-flap{animation-duration:.01s}
+  .cover-cue svg{animation:none}
+}
+
+/* toast */
+#toast{
+  position:fixed;inset-inline:0;bottom:22px;margin:0 auto;width:max-content;max-width:86%;
+  background:var(--wine-deep);color:#FDF8F1;font-size:14.5px;padding:10px 18px;border-radius:2px;
+  opacity:0;pointer-events:none;transition:opacity .2s ease;z-index:9;
+}
+#toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<audio id="bgm" src="../1-music.mp3?v=20261210e" preload="auto" playsinline></audio>
+
+<!-- envelope gate -->
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="دعوة زفاف">
+  <div class="gate-inner">
+    <p class="gate-kicker">دعوة زفاف</p>
+    <p class="gate-names">أحمد <span>&amp;</span> غادة</p>
+    <button class="env" id="openBtn" type="button" aria-label="افتح الدعوة">
+      <span class="env-body"></span>
+      <span class="env-card">
+        <span class="mono">أ&nbsp;&amp;&nbsp;غ</span>
+        <span class="card-rule"></span>
+        <span class="card-date">٢٠٢٧ • ٠١ • ١٥</span>
+      </span>
+      <span class="env-flap" aria-hidden="true">
+        <svg viewBox="0 0 300 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1.5 1.5 L150 114 L298.5 1.5" fill="#EEE1C9" stroke="#C9A96A" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="env-seal" aria-hidden="true">أ&nbsp;غ</span>
+    </button>
+    <p class="gate-hint">اضغط لفتح الدعوة
+      <svg width="15" height="9" viewBox="0 0 16 10" fill="none" aria-hidden="true"><path d="M1 1l7 7 7-7" stroke="#6B5750" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </p>
+  </div>
+</div>
+
+<button id="muteBtn" type="button" aria-pressed="false" aria-label="اسكت الموسيقى">
+  <svg class="ic-on" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M4 9.5h3l4-3.5v12l-4-3.5H4z" stroke="#57182A" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M15 9.2a4 4 0 010 5.6M17.6 6.6a7.6 7.6 0 010 10.8" stroke="#57182A" stroke-width="1.5" stroke-linecap="round"/>
+  </svg>
+  <svg class="ic-off" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M4 9.5h3l4-3.5v12l-4-3.5H4z" stroke="#57182A" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M15.5 9.5l5 5m0-5l-5 5" stroke="#57182A" stroke-width="1.5" stroke-linecap="round"/>
+  </svg>
+</button>
+
+<noscript><style>.gate{display:none}html.locked,html.locked body{overflow:auto;height:auto}</style></noscript>
+
+<div class="page">
+
+  <!-- 1. COVER -->
+  <div class="cover-wrap">
+    <div class="frame">
+      <div class="frame-in">
+        <p class="kicker"><span class="k-line"></span><span>دعوة زفاف</span><span class="k-line"></span></p>
+
+        <h1 class="names">
+          <span class="name">أحمد المغربي</span>
+          <span class="amp" aria-hidden="true">
+            <svg width="76" height="16" viewBox="0 0 76 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 8h21" stroke="#B08A4E" stroke-width="1"/>
+              <path d="M51 8h21" stroke="#B08A4E" stroke-width="1"/>
+              <path d="M38 3.4l4.3 4.6L38 12.6 33.7 8 38 3.4z" stroke="#B08A4E" stroke-width="1"/>
+              <circle cx="38" cy="8" r="1.2" fill="#B08A4E"/>
+            </svg>
+          </span>
+          <span class="name">غادة أيمن</span>
+        </h1>
+
+        <p class="verse">
+          <span class="quote">«</span>ومن آياته أن خلق لكم من أنفسكم أزواجًا لتسكنوا إليها وجعل بينكم مودة ورحمة<span class="quote">»</span>
+        </p>
+
+        <p class="cover-foot">كتب كتاب وزفّة</p>
+      </div>
+    </div>
+    <p class="cover-cue">تفاصيل الدعوة
+      <svg width="16" height="10" viewBox="0 0 16 10" fill="none" aria-hidden="true"><path d="M1 1l7 7 7-7" stroke="#A98549" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </p>
+  </div>
+
+  <!-- 1b. PHOTO -->
+  <section class="block photo-card">
+    <div class="photo-frame">
+      <img src="../3-photo.jpg?v=20261210e" alt="أحمد وغادة" width="1054" height="928">
+    </div>
+  </section>
+
+  <!-- 2. INVITATION LINE -->
+  <section class="block">
+    <p class="lead">
+      بحضوركم تتم الفرحة.<br>
+      يسعدنا أن ندعوكم لمشاركتنا حفل كتب الكتاب والزفّة،<br>
+      ونشكر لكم دعواتكم الطيبة.
+    </p>
+  </section>
+
+  <!-- 2b. THE COUPLE / FAMILIES -->
+  <section class="block">
+    <p class="eyebrow">العروسان</p>
+    <p class="fam-couple">أحمد وغادة</p>
+    <p class="fam-mono" aria-hidden="true">
+      <svg width="64" height="12" viewBox="0 0 64 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 6h22" stroke="#D8C39B" stroke-width="1"/>
+        <path d="M42 6h22" stroke="#D8C39B" stroke-width="1"/>
+        <path d="M32 2.4l3.4 3.6L32 9.6 28.6 6 32 2.4z" stroke="#B08A4E" stroke-width="1"/>
+      </svg>
+    </p>
+    <p class="fam-label">العريس</p>
+    <p class="fam-name">أحمد المغربي نجل المرحوم المغربي محمد مصطفى</p>
+    <p class="fam-label fam-gap">العروسة</p>
+    <p class="fam-name">غادة أيمن كريمة الأستاذ أيمن محمد توفيق</p>
+  </section>
+
+  <!-- 3. DATE & TIME -->
+  <section class="block">
+    <p class="eyebrow">الموعد</p>
+    <div class="date-card">
+      <p class="date-main">الجمعة ١٥ يناير ٢٠٢٧</p>
+      <p class="date-sub">بعد صلاة العشاء</p>
+      <p class="date-time"><b>٧:٠٠ مساءً</b></p>
+    </div>
+  </section>
+
+  <!-- 4. VENUE -->
+  <section class="block">
+    <p class="eyebrow">المكان</p>
+    <p class="venue-name">مسجد الفتح</p>
+    <p class="venue-addr">شارع المحافظة، الزقازيق، محافظة الشرقية</p>
+    <div class="btn-row">
+      <a class="btn" id="mapBtn" href="#" rel="noopener" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 21s7-6.1 7-11a7 7 0 10-14 0c0 4.9 7 11 7 11z" stroke="#FDF8F1" stroke-width="1.4"/>
+          <circle cx="12" cy="10" r="2.6" stroke="#FDF8F1" stroke-width="1.4"/>
+        </svg>
+        <span>افتح الموقع على الخريطة</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 5. COUNTDOWN -->
+  <section class="block">
+    <p class="eyebrow">باقي على الفرح</p>
+    <div class="cd" id="cd">
+      <div class="cell"><span class="num" id="cd-d">—</span><span class="lab">يوم</span></div>
+      <div class="cell"><span class="num" id="cd-h">—</span><span class="lab">ساعة</span></div>
+      <div class="cell"><span class="num" id="cd-m">—</span><span class="lab">دقيقة</span></div>
+      <div class="cell"><span class="num" id="cd-s">—</span><span class="lab">ثانية</span></div>
+    </div>
+    <p class="cd-note" id="cd-note"></p>
+  </section>
+
+  <!-- 6. ADD TO CALENDAR -->
+  <section class="block">
+    <p class="eyebrow">التقويم</p>
+    <div class="btn-row">
+      <button class="btn" id="icsBtn" type="button">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3.5" y="5.5" width="17" height="15" rx="1.5" stroke="#FDF8F1" stroke-width="1.4"/>
+          <path d="M3.5 10h17M8 3.5v4M16 3.5v4" stroke="#FDF8F1" stroke-width="1.4"/>
+          <path d="M12 12.6v5M9.8 15.4h4.4" stroke="#FDF8F1" stroke-width="1.4"/>
+        </svg>
+        <span>أضف الموعد إلى التقويم</span>
+      </button>
+    </div>
+    <div class="btn-row">
+      <a class="btn ghost" id="gcalBtn" href="#" rel="noopener" target="_blank">
+        <span>إضافة إلى Google Calendar</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 7. SHARE -->
+  <section class="block">
+    <p class="eyebrow">شارك الدعوة</p>
+    <div class="share">
+      <a id="waShare" href="#" rel="noopener" target="_blank">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3.2a8.7 8.7 0 00-7.4 13.3L3.4 20.6l4.3-1.1A8.7 8.7 0 1012 3.2z" stroke="#57182A" stroke-width="1.3"/>
+          <path d="M8.9 8.4c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .6.5l.7 1.6c.1.3 0 .5-.1.7l-.4.5c-.1.2-.2.3 0 .6.4.6 1.3 1.6 2.4 2 .3.1.5.1.6-.1l.5-.6c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .4-.2 1.3-.7 1.6-.5.3-1.2.4-2 .2-1-.2-2.4-.8-3.8-2.1-1.1-1-1.8-2.2-2-2.9-.2-.7-.1-1.6.3-2.2z" fill="#57182A"/>
+        </svg>
+        <span>واتساب</span>
+      </a>
+      <a id="fbShare" href="#" rel="noopener" target="_blank">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M14.6 8.4h2.2V5.5h-2.4c-2.3 0-3.7 1.4-3.7 3.7v1.6H8.5v2.9h2.2v6.8h3v-6.8h2.3l.4-2.9h-2.7V9.6c0-.8.3-1.2 1.1-1.2z" fill="#57182A"/>
+        </svg>
+        <span>فيسبوك</span>
+      </a>
+      <a id="tgShare" href="#" rel="noopener" target="_blank">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M21 4.4L3.4 11.2c-.6.2-.6 1 0 1.2l4.6 1.5 1.7 4.6c.2.5.8.6 1.1.2l2.3-2.4 4.4 3.2c.5.4 1.2.1 1.3-.5L22 5.4c.1-.6-.4-1.1-1-1z" stroke="#57182A" stroke-width="1.3" stroke-linejoin="round"/>
+        </svg>
+        <span>تيليجرام</span>
+      </a>
+      <button id="moreBtn" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="17.5" cy="6" r="2.5" stroke="#57182A" stroke-width="1.4"/>
+          <circle cx="6.5" cy="12" r="2.5" stroke="#57182A" stroke-width="1.4"/>
+          <circle cx="17.5" cy="18" r="2.5" stroke="#57182A" stroke-width="1.4"/>
+          <path d="M8.8 10.8l6.4-3.6M8.8 13.2l6.4 3.6" stroke="#57182A" stroke-width="1.4"/>
+        </svg>
+        <span>مشاركة</span>
+      </button>
+      <button id="copyBtn" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M9.5 14.5l5-5" stroke="#57182A" stroke-width="1.4"/>
+          <path d="M12.4 7.6l1.3-1.3a3.4 3.4 0 014.8 4.8l-1.9 1.9" stroke="#57182A" stroke-width="1.4"/>
+          <path d="M11.6 16.4l-1.3 1.3a3.4 3.4 0 01-4.8-4.8l1.9-1.9" stroke="#57182A" stroke-width="1.4"/>
+        </svg>
+        <span>نسخ الرابط</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- 7b. RSVP -->
+  <section class="block">
+    <p class="eyebrow">هتيجوا؟</p>
+    <p class="lead">ابعتولنا ردكم في سطر، الفرحة بتكمل بيكم.</p>
+    <div class="btn-row">
+      <a class="btn" id="rsvpWa" href="#" rel="noopener" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3.2a8.7 8.7 0 00-7.4 13.3L3.4 20.6l4.3-1.1A8.7 8.7 0 1012 3.2z" stroke="#FDF8F1" stroke-width="1.4"/>
+        </svg>
+        <span>رد على واتساب</span>
+      </a>
+    </div>
+    <div class="btn-row">
+      <a class="btn ghost" href="tel:+201128286789">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M7.2 4.2h2.3l1.4 3.6-1.9 1.3a10.6 10.6 0 005.9 5.9l1.3-1.9 3.6 1.4v2.3c0 1.1-.9 2-2 2A14.6 14.6 0 015.2 6.2c0-1.1.9-2 2-2z" stroke="#57182A" stroke-width="1.4" stroke-linejoin="round"/>
+        </svg>
+        <span>اتصل</span>
+      </a>
+    </div>
+    <p class="rsvp-num"><span dir="ltr">01128286789</span></p>
+  </section>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <svg width="120" height="12" viewBox="0 0 120 12" fill="none" aria-hidden="true">
+      <path d="M0 6h44" stroke="#D8C39B" stroke-width="1"/>
+      <path d="M76 6h44" stroke="#D8C39B" stroke-width="1"/>
+      <path d="M60 2.2l3.8 3.8L60 9.8 56.2 6 60 2.2z" stroke="#B08A4E" stroke-width="1"/>
+    </svg>
+    <p class="names-sm">أحمد وغادة</p>
+    <p class="closing">الحضور بيكمل فرحتنا</p>
+    <p class="tiny">في انتظاركم</p>
+  </div>
+
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- fixed facts ---- */
+  var WEDDING_UTC = Date.UTC(2027, 0, 15, 17, 0, 0);      /* 2027-01-15 19:00 Africa/Cairo (UTC+2, no DST) */
+  var WEDDING_END_UTC = Date.UTC(2027, 0, 15, 20, 0, 0);  /* 22:00 Cairo */
+  var VENUE = "مسجد الفتح، شارع المحافظة، الزقازيق، محافظة الشرقية";
+  var TITLE = "كتب كتاب وزفّة — أحمد المغربي وغادة أيمن";
+  var DESC = "كتب كتاب وزفّة أحمد المغربي وغادة أيمن، بعد صلاة العشاء، مسجد الفتح، الزقازيق.";
+
+  var pageUrl = (location.protocol === "http:" || location.protocol === "https:")
+    ? location.href.split("#")[0] : "";
+
+  function ar(n){ return String(n).replace(/[0-9]/g, function(d){ return "٠١٢٣٤٥٦٧٨٩".charAt(+d); }); }
+  function pad(n){ return (n < 10 ? "0" : "") + n; }
+
+  var toast = document.getElementById("toast"), toastTimer = null;
+  function say(msg){
+    toast.textContent = msg; toast.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("on"); }, 2400);
+  }
+
+  /* ---- envelope gate + music ---- */
+  var gate = document.getElementById("gate"),
+      envBtn = document.getElementById("openBtn"),
+      bgm = document.getElementById("bgm"),
+      muteBtn = document.getElementById("muteBtn"),
+      opened = false;
+
+  document.documentElement.classList.add("locked");
+
+  function showMuted(on){
+    if(on){ muteBtn.classList.add("muted"); muteBtn.setAttribute("aria-pressed","true"); muteBtn.setAttribute("aria-label","شغّل الموسيقى"); }
+    else  { muteBtn.classList.remove("muted"); muteBtn.setAttribute("aria-pressed","false"); muteBtn.setAttribute("aria-label","اسكت الموسيقى"); }
+  }
+  /* the song starts at the first sung words (about 1:12 into the track), and loops back to them */
+  var SONG_START = 71.6;
+  function seekToStart(){
+    try{ if(!bgm.currentTime || Math.abs(bgm.currentTime - SONG_START) > 1){ bgm.currentTime = SONG_START; } }catch(e){}
+  }
+  function playMusic(){
+    try{
+      if(bgm.ended || bgm.currentTime < SONG_START - 1){ seekToStart(); }
+      var p = bgm.play();
+      if(p && typeof p.catch === "function"){ p.catch(function(){ showMuted(true); }); }
+      showMuted(false);
+    }catch(e){ showMuted(true); }
+  }
+  function openInvite(){
+    if(opened) return;
+    opened = true;
+    playMusic();                       /* inside the tap gesture, so mobile allows it */
+    gate.classList.add("open");
+    setTimeout(function(){ document.body.classList.add("ready"); }, 800);
+    setTimeout(function(){ gate.classList.add("expand"); }, 1250);
+    setTimeout(function(){ gate.classList.add("gone"); document.documentElement.classList.remove("locked"); }, 2050);
+    setTimeout(function(){ gate.style.display = "none"; }, 2700);
+    window.scrollTo(0,0);
+  }
+  envBtn.addEventListener("click", openInvite);
+  muteBtn.addEventListener("click", function(){
+    if(bgm.paused){ playMusic(); }
+    else { bgm.pause(); showMuted(true); }
+  });
+  bgm.addEventListener("error", function(){ showMuted(true); });
+  bgm.addEventListener("loadedmetadata", seekToStart);
+  bgm.addEventListener("canplay", seekToStart);
+  bgm.addEventListener("ended", function(){ seekToStart(); playMusic(); });
+  bgm.addEventListener("timeupdate", function(){ if(bgm.currentTime < SONG_START - 2){ seekToStart(); } });
+
+  /* ---- map ---- */
+  document.getElementById("mapBtn").href =
+    "https://www.google.com/maps/search/?api=1&query=Masged+Al+Fath&query_place_id=ChIJa8RmXlXw9xQR9ndjP1FmD_w";
+
+  /* ---- google calendar ---- */
+  function gcalStamp(ms){
+    var d = new Date(ms);
+    return d.getUTCFullYear() + pad(d.getUTCMonth()+1) + pad(d.getUTCDate()) + "T" +
+           pad(d.getUTCHours()) + pad(d.getUTCMinutes()) + "00Z";
+  }
+  document.getElementById("gcalBtn").href =
+    "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+    "&text=" + encodeURIComponent(TITLE) +
+    "&dates=" + gcalStamp(WEDDING_UTC) + "/" + gcalStamp(WEDDING_END_UTC) +
+    "&location=" + encodeURIComponent(VENUE) +
+    "&details=" + encodeURIComponent(DESC) +
+    "&ctz=Africa/Cairo";
+
+  /* ---- ics ---- */
+  /* Cairo wall clock (UTC+2, no DST in January) for the .ics floating time */
+  function icsLocal(ms){
+    var d = new Date(ms + 2*3600*1000);
+    return d.getUTCFullYear() + pad(d.getUTCMonth()+1) + pad(d.getUTCDate()) + "T" +
+           pad(d.getUTCHours()) + pad(d.getUTCMinutes()) + "00";
+  }
+  function icsEscape(s){
+    return String(s).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");
+  }
+  var ICS = [
+    "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Ahmed-Ghada//Invitation//AR","CALSCALE:GREGORIAN",
+    "BEGIN:VEVENT",
+    "UID:katb-ketab-ahmed-ghada-20270115@invitation",
+    "DTSTAMP:20261210T090000Z",
+    "DTSTART:" + icsLocal(WEDDING_UTC),
+    "DTEND:" + icsLocal(WEDDING_END_UTC),
+    "SUMMARY:" + icsEscape(TITLE),
+    "LOCATION:" + icsEscape(VENUE),
+    "DESCRIPTION:" + icsEscape(DESC),
+    "BEGIN:VALARM","TRIGGER:-P1D","ACTION:DISPLAY",
+    "DESCRIPTION:" + icsEscape("فاكرين؟ كتب كتاب أحمد وغادة بكرة"),"END:VALARM",
+    "END:VEVENT","END:VCALENDAR"
+  ].join("\r\n") + "\r\n";
+
+  document.getElementById("icsBtn").addEventListener("click", function(){
+    try{
+      var blob = new Blob([ICS], {type:"text/calendar;charset=utf-8"});
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url; a.download = "katb-ketab-15-01-2027.ics";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+      say("الملف اتحمّل، افتحه لتضيف الموعد");
+    }catch(e){ say("مش قادر أحمّل الملف هنا، جرّب زرار Google"); }
+  });
+
+  /* ---- countdown ---- */
+  var elD = document.getElementById("cd-d"), elH = document.getElementById("cd-h"),
+      elM = document.getElementById("cd-m"), elS = document.getElementById("cd-s"),
+      note = document.getElementById("cd-note");
+
+  function tick(){
+    var diff = WEDDING_UTC - Date.now();
+    if(diff <= 0){
+      elD.textContent = "٠"; elH.textContent = "٠"; elM.textContent = "٠"; elS.textContent = "٠";
+      note.textContent = "ألف مبروك، النهاردة الفرح";
+      return;
+    }
+    var s = Math.floor(diff/1000);
+    var days = Math.floor(s/86400); s -= days*86400;
+    var hours = Math.floor(s/3600); s -= hours*3600;
+    var mins = Math.floor(s/60); var secs = s - mins*60;
+    elD.textContent = ar(days); elH.textContent = ar(pad(hours));
+    elM.textContent = ar(pad(mins)); elS.textContent = ar(pad(secs));
+  }
+  tick(); setInterval(tick, 1000);
+
+  /* ---- share ---- */
+  var shareText = "دعوة كتب كتاب وزفّة أحمد وغادة — الجمعة ١٥ يناير ٢٠٢٧، بعد صلاة العشاء، مسجد الفتح، الزقازيق.";
+  var wa = document.getElementById("waShare");
+  var fb = document.getElementById("fbShare");
+  wa.href = "https://wa.me/?text=" + encodeURIComponent(shareText + (pageUrl ? "\n" + pageUrl : ""));
+  if(pageUrl){
+    fb.href = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(pageUrl);
+  }else{
+    fb.addEventListener("click", function(e){ e.preventDefault(); say("الرابط هيشتغل بعد نشر الصفحة"); });
+  }
+
+  document.getElementById("tgShare").href =
+    "https://t.me/share/url?url=" + encodeURIComponent(pageUrl) + "&text=" + encodeURIComponent(shareText);
+
+  var RSVP_TEXT = "السلام عليكم، بخصوص فرح أحمد وغادة يوم الجمعة ١٥ يناير ٢٠٢٧: ";
+  document.getElementById("rsvpWa").href =
+    "https://wa.me/201128286789?text=" + encodeURIComponent(RSVP_TEXT);
+
+  var moreBtn = document.getElementById("moreBtn");
+  moreBtn.addEventListener("click", function(){
+    if(navigator.share){
+      navigator.share({title:TITLE, text:shareText, url:pageUrl || undefined}).catch(function(){});
+    }else{
+      say("استخدم زرار نسخ الرابط وانزله في أي تطبيق");
+    }
+  });
+
+  /* ---- reveal on scroll ---- */
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(!reduce && "IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(es){
+      for(var i=0;i<es.length;i++){
+        if(es[i].isIntersecting){ es[i].target.classList.add("in"); io.unobserve(es[i].target); }
+      }
+    }, {threshold:.05});
+    var items = document.querySelectorAll(".cover-wrap, .block, .footer");
+    for(var j=0;j<items.length;j++){ items[j].classList.add("reveal"); io.observe(items[j]); }
+  }
+
+  document.getElementById("copyBtn").addEventListener("click", function(){
+    var text = pageUrl || shareText;
+    function done(){ say(pageUrl ? "الرابط اتنسخ" : "الرابط هيشتغل بعد نشر الصفحة"); }
+    function fallback(){
+      try{
+        var ta = document.createElement("textarea");
+        ta.value = text; ta.setAttribute("readonly","");
+        ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); done();
+      }catch(e){ say("مش قادر أنسخ، جرّب تاني"); }
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>
